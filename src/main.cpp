@@ -4,6 +4,7 @@
 	SPDX-License-Identifier: GPL-3.0-or-later
 */
 
+#include "os2keys.h"
 #include "locale_dialog.h"
 #include "scores_dialog.h"
 #include "window.h"
@@ -17,6 +18,7 @@
 int main(int argc, char** argv)
 {
 	QApplication app(argc, argv);
+	new Os2Keys(&app);
 	app.setApplicationName("Gottet");
 	app.setApplicationVersion(VERSIONSTR);
 	app.setApplicationDisplayName(Window::tr("Gottet"));
